@@ -32,9 +32,9 @@ Established suppliers should have long-term relationships with research institut
 - ❌ Pressure to buy in bulk without a sample option
 
 ---
-🔗 **Main website:** [Axion Chemicals](https://axionchemical.com)
+🔗 **Main website:** [Axion Chemicals](https://axionchemicals.shop)
 ## About This Resource
-[Alpha](https://axionchemical.com/product/alpha-php-boh-php/)
+[Alpha](https://axionchemicals.shop/product/alpha-php-boh-php/)
 
 This guide is maintained by **Axion Chemicals** as a free resource for the research community.
 
